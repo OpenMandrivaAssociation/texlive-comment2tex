@@ -1,9 +1,9 @@
 %global tl_name comment2tex
-%global tl_revision 79318
+%global tl_revision 79755
 
 Name:		texlive-%{tl_name}
 Epoch:		1
-Version:	1.0
+Version:	1.1
 Release:	%{tl_revision}.1
 Summary:	Include annotated source files as LaTeX listings
 Group:		Publishing
